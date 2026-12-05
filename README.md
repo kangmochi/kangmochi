@@ -1,6 +1,6 @@
 ### mochii
 
-I build on-chain mechanisms, agent-driven apps, and occasional hardware or browser experiments. Most of my time goes into smart contracts, TypeScript tooling, and hackathon prototypes that actually ship to a live URL.
+I build on-chain mechanisms, agent-driven apps, and occasional hardware experiments. Most of my time goes into smart contracts, TypeScript tooling, and hackathon prototypes that actually ship to a live URL.
 
 #### Selected work
 
@@ -10,12 +10,11 @@ I build on-chain mechanisms, agent-driven apps, and occasional hardware or brows
 | **[Swarmpad](https://github.com/kangmochi/Swarmpad)** | Agent-run mining launchpad on NEAR testnet where a markdown spec becomes a fixed-supply token unlocked via proof-of-work. | [Live](https://swarmpad.vercel.app) |
 | **[Phylaxtag](https://github.com/kangmochi/Phylaxtag)** | On-chain NFT warranty with an issuer-funded pool on NEAR that lives on the physical item and moves with ownership. | [Live](https://phylaxtag.vercel.app) |
 | **[Kept](https://github.com/kangmochi/Kept)** | Even Realities G2 smart glasses app that listens for spoken promises and files them straight into Notion. | [Demo](https://youtu.be/ouklRUDLAFQ) |
-| **[Kestrel vs Cinder](https://github.com/kangmochi/tactical-fps-threejs)** | Round-based tactical FPS in Three.js built for a make.fun bounty. | [Bounty](https://make.fun/bounty/threejs-fps-02) |
 
 #### Stack
 
 - **On-chain:** Solidity, Foundry, NEAR, viem
-- **Apps & agents:** TypeScript, React, Python, Three.js
+- **Apps & agents:** TypeScript, React, Python
 
 ---
 
